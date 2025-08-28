@@ -1,0 +1,224 @@
+.book-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.book-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.book-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.book-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.book-content {
+  padding: 1rem;
+}
+
+.book-title {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.book-author {
+  margin: 0 0 0.5rem 0;
+  color: #64748b;
+  font-style: italic;
+}
+
+.book-owner {
+  margin: 0 0 1rem 0;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.book-meta {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.condition-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.condition-excellent {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.condition-good {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.condition-fair {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.condition-poor {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.availability-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.availability-badge.available {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.availability-badge.unavailable {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.book-actions {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 1rem;
+}
+
+.request-btn {
+  width: 100%;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.request-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.request-form {
+  width: 100%;
+}
+
+.request-form textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.request-form textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.request-form-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.request-form-actions button {
+  flex: 1;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.request-form-actions button[type="submit"] {
+  background-color: #2563eb;
+  color: white;
+}
+
+.request-form-actions button[type="submit"]:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+.request-form-actions button[type="submit"]:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.cancel-btn {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+.cancel-btn:hover {
+  background-color: #e5e7eb;
+}
+
+.owner-actions {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.make-unavailable {
+  background-color: #ea580c;
+  color: white;
+}
+
+.make-unavailable:hover {
+  background-color: #dc2626;
+}
+
+.make-available {
+  background-color: #059669;
+  color: white;
+}
+
+.make-available:hover {
+  background-color: #047857;
+}
+
+.delete-btn {
+  background-color: #dc2626;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.delete-btn:hover {
+  background-color: #b91c1c;
+}

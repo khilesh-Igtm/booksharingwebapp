@@ -1,0 +1,157 @@
+.request-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  transition: box-shadow 0.2s;
+}
+
+.request-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.request-book-info {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.request-book-image {
+  width: 80px;
+  height: 100px;
+  flex-shrink: 0;
+}
+
+.request-book-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.request-book-details h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+  color: #1e293b;
+}
+
+.request-book-details p {
+  margin: 0 0 0.5rem 0;
+  color: #64748b;
+  font-style: italic;
+}
+
+.status-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.status-pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status-accepted {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-declined {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.request-details {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 1rem;
+}
+
+.request-user p {
+  margin: 0 0 0.5rem 0;
+  color: #374151;
+}
+
+.request-message {
+  margin-bottom: 1rem;
+}
+
+.request-message p {
+  margin: 0 0 0.5rem 0;
+}
+
+.message-text {
+  background-color: #f8fafc;
+  padding: 0.75rem;
+  border-radius: 4px;
+  border-left: 3px solid #2563eb;
+  font-style: italic;
+  color: #475569;
+}
+
+.request-date {
+  margin-bottom: 1rem;
+}
+
+.request-date p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.request-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.accept-btn {
+  background-color: #059669;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.accept-btn:hover {
+  background-color: #047857;
+}
+
+.decline-btn {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.decline-btn:hover {
+  background-color: #b91c1c;
+}
+
+.requests-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .request-book-info {
+    flex-direction: column;
+  }
+
+  .request-book-image {
+    width: 100px;
+    height: 120px;
+  }
+
+  .request-actions {
+    flex-direction: column;
+  }
+}
