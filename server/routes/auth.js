@@ -64,8 +64,8 @@ router.post('/login', async (req, res) => {
     // Store JWT in cookie (HttpOnly, Secure in production)
     res.cookie("token", token, {
       httpOnly: true,
-      secure: false, // only https in prod
-      sameSite: "lax",
+      secure: true, // only https in prod
+      sameSite: "none",
       maxAge: 7 * 24 * 60 * 60 * 1000 // 7 days
     });
 
@@ -91,8 +91,8 @@ router.get('/me', auth, (req, res) => {
 router.post('/logout', (req, res) => {
   res.clearCookie("token", {
     httpOnly: true,
-    secure: false,  // must match login
-    sameSite: "lax"
+    secure: true,  // must match login
+    sameSite: "none"
   });
   res.json({ message: "Logged out successfully" });
 });
